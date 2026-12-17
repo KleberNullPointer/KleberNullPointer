@@ -18,8 +18,5 @@ Estudante de Ciência da Computação na **UFABC** , construindo minha carreira 
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black)
 
-## 🎓 Formação complementar
-- SQL - Structured Query Language (FGV, 24h)
-
 ## 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/kleber-lucas-santana-32b040232)
