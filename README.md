@@ -3,7 +3,7 @@
 Estudante de Ciência da Computação na **UFABC** , construindo minha carreira na área de **dados**.
 
 ## 🔬 No que estou trabalhando
-- **Iniciação Científica (FAPESP):** reposicionamento de fármacos para câncer
+- **[Iniciação Científica(FAPESP)](https://github.com/KleberNullPointer/CancerDrugRepo-IC):** reposicionamento de fármacos para câncer
 - **Projetos de dados:** pipelines ETL com Python, SQL e PostgreSQL
 - **Estudos:** Redes Neurais, Compiladores e Estruturas de Dados
 
