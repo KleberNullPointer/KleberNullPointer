@@ -8,7 +8,7 @@ Estudante de Ciência da Computação na **UFABC** , construindo minha carreira 
 - **Estudos:** Redes Neurais, Compiladores e Estruturas de Dados
 
 ## 📊 Projetos em destaque
-- **[etl-bcb](link-do-repo):** pipeline ETL com a API SGS do Banco Central
+- **[etl-bcb](https://github.com/KleberNullPointer/etl-bcb):** pipeline ETL com a API SGS do Banco Central
 - **Dashboard Desenrola Brasil:** painel interativo em Power BI com dados abertos do Banco Central
 - **Previsão de séries temporais:** comparação entre MLP e RNN com o dataset Daily Website Visitors
 
