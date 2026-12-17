@@ -1,4 +1,4 @@
-# Olá, eu sou o Kleber! 👋
+# Olá, eu sou o Kleber! 
 
 Estudante de Ciência da Computação na **UFABC** , construindo minha carreira na área de **dados**.
 
