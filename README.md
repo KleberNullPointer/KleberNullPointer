@@ -22,4 +22,4 @@ Estudante de Ciência da Computação na **UFABC** , construindo minha carreira 
 - SQL - Structured Query Language (FGV, 24h)
 
 ## 📫 Contato
-[LinkedIn](https://linkedin.com/in/seu-perfil)
+[LinkedIn](www.linkedin.com/in/kleber-lucas-santana-32b040232)
