@@ -1,6 +1,6 @@
 # Olá, eu sou o Kleber! 👋
 
-Estudante de Ciência da Computação na **UFABC** (formatura prevista para 2028), construindo minha carreira na área de **dados**.
+Estudante de Ciência da Computação na **UFABC** , construindo minha carreira na área de **dados**.
 
 ## 🔬 No que estou trabalhando
 - **Iniciação Científica (FAPESP):** reposicionamento de fármacos para câncer
