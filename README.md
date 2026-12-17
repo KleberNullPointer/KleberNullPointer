@@ -1,9 +1,25 @@
-<h1 align="center">Hi 👋, I'm Kleber</h1>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+# Olá, eu sou o Kleber! 👋
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+Estudante de Ciência da Computação na **UFABC** (formatura prevista para 2028), construindo minha carreira na área de **dados**.
 
+## 🔬 No que estou trabalhando
+- **Iniciação Científica (FAPESP):** reposicionamento de fármacos para câncer
+- **Projetos de dados:** pipelines ETL com Python, SQL e PostgreSQL
+- **Estudos:** Redes Neurais, Compiladores e Estruturas de Dados
 
+## 📊 Projetos em destaque
+- **[etl-bcb](link-do-repo):** pipeline ETL com a API SGS do Banco Central
+- **Dashboard Desenrola Brasil:** painel interativo em Power BI com dados abertos do Banco Central
+- **Previsão de séries temporais:** comparação entre MLP e RNN com o dataset Daily Website Visitors
+
+## 🛠️ Tecnologias
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black)
+
+## 🎓 Formação complementar
+- SQL - Structured Query Language (FGV, 24h)
+
+## 📫 Contato
+[LinkedIn](https://linkedin.com/in/seu-perfil)
